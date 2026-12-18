@@ -1,560 +1,751 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html>
+
 <head>
-    <meta name="google-site-verification" content="AriM-vftQociVzeK_R9FnipXcGALdNjt-Ehe3zwGLlo" />
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eightronix Media | Digital Marketing Agency in India | eightronix media</title>
-    <link rel="icon" type="image/png" href="favicon.png">
+    <title>Eightronix Media</title>
 
-     <meta name="description" content="Eightronix Media is a digital marketing agency providing SEO, social media marketing, website design and AI tools services.">
-    <meta name="keywords" content="Digital Marketing, SEO Services, Social Media Marketing, Website Design, AI Tools, Eightronix Media">
     
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        display: ['"Space Grotesk"', 'sans-serif'],
-                        body: ['"Inter"', 'sans-serif'],
-                    },
-                    colors: {
-                        dark: '#0A0A0A',
-                        card: '#171717',
-                        primary: '#8A2BE2', // Electric Purple
-                        secondary: '#00FFFF', // Cyber Blue
-                    }
-                }
-            }
-        }
-    </script>
+<style>
 
-    <style>
-        /* Custom Glowing Orb Background */
-        body {
-            background-color: #0A0A0A;
-            background-image: 
-                radial-gradient(circle at 15% 50%, rgba(138, 43, 226, 0.08) 0%, transparent 50%),
-                radial-gradient(circle at 85% 30%, rgba(0, 255, 255, 0.05) 0%, transparent 50%);
-            background-attachment: fixed;
-            color: #ffffff;
-        }
-        
-        /* Glassmorphism utilities */
-        .glass-card {
-            background: rgba(23, 23, 23, 0.6);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            transition: all 0.3s ease;
-        }
-        .glass-card:hover {
-            border-color: rgba(0, 255, 255, 0.4);
-            box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
-            transform: translateY(-5px);
-        }
+    body {
+        background-color: black;
+        color: white;
+        font-family: Arial;
+        margin: 0;
+    }
 
-        /* Gradient Text */
-        .text-gradient {
-            background-clip: text;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-image: linear-gradient(to right, #8A2BE2, #00FFFF);
-            
-        }
-        .hero-title{
-opacity:0;
-transform:translateY(40px);
-animation:heroReveal 1.2s ease forwards;
+    h1 {
+        color: #6420E8;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+        border-bottom: 1px solid purple;
+    }
+
+    .logo {
+        color: #8B2EFF;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 10px;
+    }
+
+
+.hero {
+    padding: 70px 40px;
 }
 
-@keyframes heroReveal{
-to{
-opacity:1;
-transform:translateY(0);
+.hero h1 {
+    font-size: 55px;
+    max-width: 650px;
 }
+
+.hero span {
+    color: #8B2EFF;
 }
-    </style>
+
+.hero p {
+    color: white;
+    font-size: 18px;
+}
+
+.hero button {
+    background: #6420E8;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.logo img {
+    width: 220px;
+    height: auto;
+    display: block;
+}
+
+/* FUTURISTIC HERO DESIGN */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 550px;
+    padding: 70px 40px;
+    gap: 30px;
+    overflow: hidden;
+}
+
+.hero-content {
+    width: 55%;
+}
+
+.hero-visual {
+    width: 45%;
+    height: 420px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glow-circle {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #A855F7, #6420E8 45%, #17002E 80%);
+    box-shadow: 0 0 30px #8B2EFF, 0 0 80px #6420E8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: glow 3s infinite alternate;
+}
+
+.inner-circle {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    background: #080808;
+    border: 2px solid #A855F7;
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.floating-card {
+    position: absolute;
+    background: #171020;
+    color: white;
+    border: 1px solid #8B2EFF;
+    padding: 16px 22px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 0 20px #6420E855;
+    z-index: 3;
+}
+
+.card-one {
+    top: 35px;
+    right: 0;
+}
+
+.card-two {
+    bottom: 90px;
+    left: 0;
+}
+
+.card-three {
+    bottom: 15px;
+    right: 0;
+}
+
+@keyframes glow {
+    from {
+        transform: scale(0.96);
+    }
+    to {
+        transform: scale(1.04);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .hero-content,
+    .hero-visual {
+        width: 100%;
+    }
+
+    .hero-visual {
+        height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 80px 40px;
+    text-align: center;
+    background: #0A0612;
+    color: white;
+}
+
+.about h2 {
+    color: #A855F7;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #CCCCCC;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+.about-box {
+    max-width: 650px;
+    margin: 40px auto 0;
+    padding: 30px;
+    background: #171020;
+    border: 1px solid #6420E8;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #6420E833;
+}
+
+.about-box h3 {
+    color: #A855F7;
+    font-size: 25px;
+}
+
+/* SERVICES SECTION */
+
+.services {
+    padding: 80px 40px;
+    background: #080808;
+    color: white;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 40px;
+    color: #A855F7;
+    margin-bottom: 15px;
+}
+
+.services-intro {
+    color: #CCCCCC;
+    font-size: 18px;
+    margin-bottom: 50px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.service-card {
+    background: #171020;
+    border: 1px solid #6420E8;
+    border-radius: 15px;
+    padding: 35px 20px;
+    transition: 0.3s;
+}
+
+.service-card h3 {
+    color: #A855F7;
+    font-size: 22px;
+}
+
+.service-card p {
+    color: #CCCCCC;
+    line-height: 1.6;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #6420E855;
+}
+
+@media (max-width: 768px) {
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* PORTFOLIO SECTION */
+
+.portfolio {
+    padding: 80px 40px;
+    background: #0A0612;
+    color: white;
+    text-align: center;
+}
+
+.portfolio h2 {
+    font-size: 40px;
+    color: #A855F7;
+    margin-bottom: 15px;
+}
+
+.portfolio > p {
+    color: #CCCCCC;
+    font-size: 18px;
+    margin-bottom: 50px;
+}
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.portfolio-card {
+    background: #171020;
+    border: 1px solid #6420E8;
+    border-radius: 15px;
+    padding: 40px 20px;
+    transition: 0.3s;
+}
+
+.portfolio-card h3 {
+    color: #A855F7;
+    font-size: 22px;
+}
+
+.portfolio-card p {
+    color: #CCCCCC;
+    line-height: 1.6;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #6420E855;
+}
+
+@media (max-width: 768px) {
+    .portfolio-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 80px 40px;
+    background: #080808;
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 40px;
+    color: #A855F7;
+    margin-bottom: 20px;
+}
+
+.contact > p {
+    color: #CCCCCC;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+    padding: 40px;
+    background: #171020;
+    border: 1px solid #6420E8;
+    border-radius: 18px;
+    box-shadow: 0 0 25px #6420E833;
+}
+
+.contact-box h3 {
+    color: #A855F7;
+    font-size: 25px;
+}
+
+.contact-box p {
+    color: #CCCCCC;
+    font-size: 17px;
+    margin: 20px 0;
+}
+
+.contact-box button {
+    background: #6420E8;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* FOOTER SECTION */
+
+.footer {
+    background: #050505;
+    color: white;
+    text-align: center;
+    padding: 50px 20px 25px;
+    border-top: 1px solid #6420E8;
+}
+
+.footer h3 {
+    color: #A855F7;
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+.footer > p {
+    color: #CCCCCC;
+    margin: 20px 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #A855F7;
+}
+
+.footer .copyright {
+    border-top: 1px solid #29202F;
+    padding-top: 20px;
+    font-size: 14px;
+    color: #999999;
+}
+
+/* SMOOTH SCROLLING */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* SOCIAL MEDIA BUTTONS */
+
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.social-buttons a {
+    text-decoration: none;
+    padding: 15px 28px;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+}
+
+.instagram-btn {
+    background: linear-gradient(45deg, #833AB4, #E1306C, #FCAF45);
+}
+
+.social-buttons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #A855F7;
+}
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    background: #8B2EFF;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    font-size: 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    header {
+        position: relative;
+        padding: 15px 20px;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    header nav.active {
+        display: flex;
+    }
+
+    header nav a {
+        margin: 0;
+    }
+}
+
+
+
+
+
+
+</style>
+
 </head>
-<body class="font-body antialiased overflow-x-hidden">
-   
 
-    <nav class="fixed w-full z-50 top-0 bg-dark/80 backdrop-blur-md border-b border-white/10 transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+<body>
+
+
+<header>
+
+    <div class="logo">
+    <img src="eightronix-logo-white-text (1)(1).png" alt="Eightronix Media Logo">
+</div>
+<button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('active')">
+    ☰
+</button>
+
+    
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+
+</header>
+
+
+
+<section class="hero" id="Home">
+
+    <div class="hero-content">
+
+        <h1>
+            We Build Brands That
+            <span>Grow Online.</span>
+        </h1>
+
+        <p>
+            Performance-Driven Marketing,
+            Creative Content & Digital Strategies.
+        </p>
+
         
-<a href="#" class="font-display font-bold text-4xl tracking-tight text-white">
-Eightronix<span class="text-cyan-400">Media</span>
-</a>
-           
-                
-            <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
-                <a href="#about" class="hover:text-white transition-colors">About</a>
-                <a href="#services" class="hover:text-white transition-colors">Services</a>
-                <a href="#portfolio" class="hover:text-white transition-colors">Work</a>
-                <a href="blog.html" class="hover:text-white transition-colors">Blog</a>
-                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
-            </div>
-            <a href="#contact" class="hidden md:inline-block px-5 py-2 rounded-full bg-secondary text-dark font-semibold hover:bg-white transition-all shadow-[0_0_15px_rgba(0,255,255,0.4)]">
-                Get Started
-            </a>
-        </div>
-    </nav>
+<button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+    Start Your Project
+</button>
 
 
-    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-20 px-6 reveal">
-        <div class="text-center max-w-4xl mx-auto z-10">
-            <h1 class="hero-title font-display text-5xl md:text-7xl font-bold leading-tight mb-6">
-Turning <span class="text-gradient">Attention</span> <br />
-Into <span id="typing" class="text-gradient"></span>
-</h1>
-            <p class="text-lg md:text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
-                We help brands grow with smart marketing, creative design, and powerful digital strategies.
-            </p>
-            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 border-t border-transparent">
-                <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-full bg-secondary text-dark font-bold text-lg hover:bg-white hover:shadow-[0_0_20px_rgba(0,255,255,0.6)] transition-all">
-                    Get Started
-                </a>
-                <a href="#portfolio" class="w-full sm:w-auto px-8 py-4 rounded-full border border-white/20 hover:border-primary hover:bg-primary/10 transition-all text-lg font-medium">
-                    View Our Work
-                </a>
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="glow-circle">
+            <div class="inner-circle">
+                EM
             </div>
         </div>
-    </section>
-   
-    <section id="about" class="py-24 px-6 relative border-t border-white/5 bg-dark/50">
-        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
-            <div>
-                <h2 class="font-display text-3xl md:text-5xl font-bold mb-6">About Eightronix-Media</h2>
-                <p class="text-gray-400 text-lg mb-6 leading-relaxed">
-                    Eightronix Media is a creative digital marketing agency focused on helping businesses grow faster online.
-                </p>
-                <p class="text-gray-400 text-lg mb-6 leading-relaxed">
-                    We combine strategy, creativity, and technology to build brands that stand out and convert attention into revenue.
-                </p>
-                <div class="p-6 border-l-4 border-primary bg-primary/5 rounded-r-lg">
-                    <p class="font-display font-semibold text-xl">
-                        Our mission is simple: <br>
-                        <span class="text-secondary text-lg font-normal">Help businesses scale with smart marketing strategies.</span>
-                    </p>
-                </div>
-            </div>
-            <div class="relative">
-                <div class="aspect-square rounded-2xl bg-gradient-to-tr from-card to-dark border border-white/10 flex items-center justify-center relative overflow-hidden shadow-2xl">
-                    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center opacity-30 mix-blend-overlay"></div>
-                    <div class="glass-card p-8 rounded-xl z-10 text-center">
-                        <i class="fa-solid fa-arrow-trend-up text-5xl text-secondary mb-4 drop-shadow-[0_0_10px_rgba(0,255,255,0.8)]"></i>
-                        <h3 class="font-display font-bold text-2xl">Scale Your Brand</h3>
-                    </div>
-                </div>
-            </div>
+
+        <div class="floating-card card-one">
+            META ADS
         </div>
-    </section>
 
-    <section id="about" class="py-24 px-6 relative border-t border-white/5 bg-dark/50 reveal">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="font-display text-3xl md:text-5xl font-bold mb-4">Our Services</h2>
-                <p class="text-gray-400 text-lg">Comprehensive digital solutions to dominate your market.</p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="glass-card p-8 rounded-2xl">
-                    <div class="w-14 h-14 rounded-full bg-primary/20 flex items-center justify-center mb-6 text-primary text-2xl">
-                        <i class="fa-solid fa-hashtag"></i>
-                    </div>
-                    <h3 class="font-display text-xl font-bold mb-3">Social Media Marketing</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Grow your brand on Instagram, Facebook, and other platforms with powerful content strategies.</p>
-                </div>
-                <div class="glass-card p-8 rounded-2xl">
-                    <div class="w-14 h-14 rounded-full bg-secondary/20 flex items-center justify-center mb-6 text-secondary text-2xl">
-                        <i class="fa-solid fa-bullseye"></i>
-                    </div>
-                    <h3 class="font-display text-xl font-bold mb-3">Meta Ads Management</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">We create high-converting Facebook & Instagram ad campaigns that generate leads and sales.</p>
-                </div>
-                <div class="glass-card p-8 rounded-2xl">
-                    <div class="w-14 h-14 rounded-full bg-purple-500/20 flex items-center justify-center mb-6 text-purple-400 text-2xl">
-                        <i class="fa-solid fa-gem"></i>
-                    </div>
-                    <h3 class="font-display text-xl font-bold mb-3">Branding & Logo Design</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Build a memorable brand identity that people trust and remember.</p>
-                </div>
-                <div class="glass-card p-8 rounded-2xl">
-                    <div class="w-14 h-14 rounded-full bg-pink-500/20 flex items-center justify-center mb-6 text-pink-400 text-2xl">
-                        <i class="fa-solid fa-camera"></i>
-                    </div>
-                    <h3 class="font-display text-xl font-bold mb-3">Content Creation</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Creative posts, reels, thumbnails, and visuals that attract attention.</p>
-                </div>
-                <div class="glass-card p-8 rounded-2xl">
-                    <div class="w-14 h-14 rounded-full bg-blue-500/20 flex items-center justify-center mb-6 text-blue-400 text-2xl">
-                        <i class="fa-solid fa-microchip"></i>
-                    </div>
-                    <h3 class="font-display text-xl font-bold mb-3">AI Marketing Strategy</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Using AI tools to optimize campaigns and grow businesses faster.</p>
-                </div>
-                <div class="glass-card p-8 rounded-2xl">
-                    <div class="w-14 h-14 rounded-full bg-green-500/20 flex items-center justify-center mb-6 text-green-400 text-2xl">
-                        <i class="fa-solid fa-laptop-code"></i>
-                    </div>
-                    <h3 class="font-display text-xl font-bold mb-3">Website Design</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Modern, premium websites that convert visitors into paying customers.</p>
-                </div>
-            </div>
+        <div class="floating-card card-two">
+            GOOGLE ADS
         </div>
-    </section>
 
-    <section class="py-24 px-6 border-y border-white/5 bg-[#0f0f13] reveal">
-        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16">
-            
-            <div>
-                <h2 class="font-display text-3xl md:text-4xl font-bold mb-8">Why Businesses Choose Eightronix Media</h2>
-                <ul class="space-y-4">
-                    <li class="flex items-center gap-4 glass-card p-4 rounded-lg">
-                        <div class="text-secondary"><i class="fa-solid fa-circle-check"></i></div>
-                        <span class="font-medium text-lg">Data-Driven Strategies</span>
-                    </li>
-                    <li class="flex items-center gap-4 glass-card p-4 rounded-lg">
-                        <div class="text-secondary"><i class="fa-solid fa-circle-check"></i></div>
-                        <span class="font-medium text-lg">Creative & Unique Designs</span>
-                    </li>
-                    <li class="flex items-center gap-4 glass-card p-4 rounded-lg">
-                        <div class="text-secondary"><i class="fa-solid fa-circle-check"></i></div>
-                        <span class="font-medium text-lg">Results-Focused Marketing</span>
-                    </li>
-                    <li class="flex items-center gap-4 glass-card p-4 rounded-lg">
-                        <div class="text-secondary"><i class="fa-solid fa-circle-check"></i></div>
-                        <span class="font-medium text-lg">Affordable for Growing Businesses</span>
-                    </li>
-                    <li class="flex items-center gap-4 glass-card p-4 rounded-lg">
-                        <div class="text-secondary"><i class="fa-solid fa-circle-check"></i></div>
-                        <span class="font-medium text-lg">Personalized Marketing Plans</span>
-                    </li>
-                </ul>
-            </div>
-
-            <div>
-                <h2 class="font-display text-3xl md:text-4xl font-bold mb-8">Our Simple Growth Process</h2>
-                <div class="relative border-l border-white/20 ml-4 space-y-8 pb-4">
-                    <div class="relative pl-8">
-                        <div class="absolute -left-3 top-0 w-6 h-6 rounded-full bg-dark border-2 border-primary flex items-center justify-center">
-                            <div class="w-2 h-2 rounded-full bg-primary"></div>
-                        </div>
-                        <h4 class="font-display font-bold text-xl mb-1 text-primary">Step 1: Strategy</h4>
-                        <p class="text-gray-400">We understand your business and target audience.</p>
-                    </div>
-                    <div class="relative pl-8">
-                        <div class="absolute -left-3 top-0 w-6 h-6 rounded-full bg-dark border-2 border-primary flex items-center justify-center">
-                            <div class="w-2 h-2 rounded-full bg-primary"></div>
-                        </div>
-                        <h4 class="font-display font-bold text-xl mb-1 text-primary">Step 2: Create</h4>
-                        <p class="text-gray-400">We design high-quality, thumb-stopping marketing content.</p>
-                    </div>
-                    <div class="relative pl-8">
-                        <div class="absolute -left-3 top-0 w-6 h-6 rounded-full bg-dark border-2 border-secondary flex items-center justify-center">
-                            <div class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_10px_#00FFFF]"></div>
-                        </div>
-                        <h4 class="font-display font-bold text-xl mb-1 text-secondary">Step 3: Launch</h4>
-                        <p class="text-gray-400">We run targeted ads and campaigns to grow your brand.</p>
-                    </div>
-                    <div class="relative pl-8">
-                        <div class="absolute -left-3 top-0 w-6 h-6 rounded-full bg-dark border-2 border-secondary flex items-center justify-center">
-                            <div class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_10px_#00FFFF]"></div>
-                        </div>
-                        <h4 class="font-display font-bold text-xl mb-1 text-secondary">Step 4: Scale</h4>
-                        <p class="text-gray-400">We analyze the data and scale winning strategies for maximum ROI.</p>
-                    </div>
-                </div>
-            </div>
+        <div class="floating-card card-three">
+            SEO STRATEGY
         </div>
-    </section>
 
-    <section id="portfolio" class="py-24 px-6 reveal">
-        <div class="max-w-7xl mx-auto">
-            <h2 class="font-display text-3xl md:text-5xl font-bold mb-12 text-center">Our Work</h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div class="group relative rounded-2xl overflow-hidden bg-card aspect-video border border-white/10 cursor-pointer">
-                    <div class="absolute inset-0 bg-gradient-to-br from-purple-900/50 to-dark opacity-50 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center transition-transform group-hover:scale-110 duration-500 z-0"></div>
-                    <div class="absolute bottom-0 left-0 w-full p-8 z-20 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
-                        <p class="text-secondary text-sm font-bold uppercase tracking-wider mb-2">Social Media Designs</p>
-                        <h3 class="font-display text-2xl font-bold">Viral Content Strategy</h3>
-                    </div>
-                </div>
-                <div class="group relative rounded-2xl overflow-hidden bg-card aspect-video border border-white/10 cursor-pointer">
-                    <div class="absolute inset-0 bg-gradient-to-br from-blue-900/50 to-dark opacity-50 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center transition-transform group-hover:scale-110 duration-500 z-0"></div>
-                    <div class="absolute bottom-0 left-0 w-full p-8 z-20 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
-                        <p class="text-secondary text-sm font-bold uppercase tracking-wider mb-2">Ad Campaign Results</p>
-                        <h3 class="font-display text-2xl font-bold">300% ROAS for E-com</h3>
-                    </div>
-                </div>
-            </div>
+    </div>
+
+    
+
+</section>
+
+<section class="about" id="about">
+
+    <h2>About Eightronix Media</h2>
+
+    <p>
+        We help businesses build a powerful online presence
+        through creative marketing and smart digital strategies.
+    </p>
+
+    <div class="about-box">
+        <h3>Our Mission</h3>
+        <p>
+            To help brands grow, connect with customers
+            and achieve digital success.
+        </p>
+    </div>
+
+</section>
+
+<section class="services" id="services">
+
+    <h2>Our Services</h2>
+
+    <p class="services-intro">
+        Powerful Digital Solutions For Your Business Growth.
+    </p>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <h3>Social Media Marketing</h3>
+            <p>Grow your brand on Instagram and Facebook.</p>
         </div>
-    </section>
 
-    <section id="blog" class="py-24 px-6 bg-dark/50 border-y border-white/5 reveal">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="font-display text-3xl md:text-5xl font-bold mb-4">Our Blog</h2>
-                <p class="text-gray-400 text-lg">Stay updated with the latest marketing trends, tips, and strategies.</p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:shadow-[0_0_30px_rgba(0,255,255,0.2)]">
-                    <div class="h-48 bg-gradient-to-br from-purple-900 to-primary/20 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop" alt="Blog" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <div class="p-6">
-                        <p class="text-secondary text-sm font-bold uppercase tracking-wider mb-2">Digital Marketing</p>
-                        <h3 class="font-display text-xl font-bold mb-3">5 Social Media Strategies That Drive Sales</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Learn proven tactics to increase engagement and convert followers into customers.</p>
-                        <a href="blog.html" class="text-secondary hover:text-white font-semibold flex items-center gap-2">
-                            Read More <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:shadow-[0_0_30px_rgba(0,255,255,0.2)]">
-                    <div class="h-48 bg-gradient-to-br from-blue-900 to-secondary/20 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" alt="Blog" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <div class="p-6">
-                        <p class="text-secondary text-sm font-bold uppercase tracking-wider mb-2">SEO Tips</p>
-                        <h3 class="font-display text-xl font-bold mb-3">The Ultimate Guide to SEO in 2026</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Master the latest SEO techniques and rank higher on search engines.</p>
-                        <a href="blog.html" class="text-secondary hover:text-white font-semibold flex items-center gap-2">
-                            Read More <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="glass-card rounded-2xl overflow-hidden group cursor-pointer hover:shadow-[0_0_30px_rgba(0,255,255,0.2)]">
-                    <div class="h-48 bg-gradient-to-br from-pink-900 to-purple-900/20 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?q=80&w=800&auto=format&fit=crop" alt="Blog" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <div class="p-6">
-                        <p class="text-secondary text-sm font-bold uppercase tracking-wider mb-2">AI Marketing</p>
-                        <h3 class="font-display text-xl font-bold mb-3">How AI is Revolutionizing Digital Marketing</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">Discover how artificial intelligence is transforming marketing strategies.</p>
-                        <a href="blog.html" class="text-secondary hover:text-white font-semibold flex items-center gap-2">
-                            Read More <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="text-center mt-12">
-                <a href="blog.html" class="inline-block px-8 py-4 rounded-full border border-secondary text-secondary font-bold hover:bg-secondary/10 transition-all">
-                    View All Blog Posts
-                </a>
-            </div>
+        <div class="service-card">
+            <h3>Meta Ads</h3>
+            <p>Reach the right audience with powerful ads.</p>
         </div>
-    </section>
 
-    <section class="py-24 px-6 bg-dark/50 border-y border-white/5 reveal">
-        <div class="max-w-7xl mx-auto">
-            <h2 class="font-display text-3xl md:text-5xl font-bold mb-12 text-center">What Our Clients Say</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="glass-card p-8 rounded-2xl">
-                    <div class="text-yellow-400 text-sm mb-4">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-300 italic mb-6">"Eightronix-Media completely transformed our online presence. Our engagement skyrocketed, and the Meta Ads they run are bringing in consistent sales."</p>
-                    <div>
-                        <h5 class="font-bold text-white">Sarah Jenkins</h5>
-                        <p class="text-sm text-gray-500">Founder, Local Tech Startup</p>
-                    </div>
-                </div>
-                <div class="glass-card p-8 rounded-2xl">
-                    <div class="text-yellow-400 text-sm mb-4">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-300 italic mb-6">"Their design team built a brand identity that perfectly captures our vision. The process was smooth, and the ROI from their marketing strategies has been incredible."</p>
-                    <div>
-                        <h5 class="font-bold text-white">David Chen</h5>
-                        <p class="text-sm text-gray-500">CEO, E-Commerce Brand</p>
-                    </div>
-                </div>
-                <div class="glass-card p-8 rounded-2xl">
-                    <div class="text-yellow-400 text-sm mb-4">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-300 italic mb-6">"I'm extremely impressed with their data-driven approach. They didn't just guess; they tested, optimized, and scaled our campaigns perfectly."</p>
-                    <div>
-                        <h5 class="font-bold text-white">Michael Roberts</h5>
-                        <p class="text-sm text-gray-500">Owner, Real Estate Firm</p>
-                    </div>
-                </div>
-            </div>
+        <div class="service-card">
+            <h3>Google Ads</h3>
+            <p>Get more leads and grow your business.</p>
         </div>
-    </section>
 
-    <section class="py-24 px-6 reveal">
-        <div class="max-w-5xl mx-auto bg-gradient-to-r from-purple-900 to-blue-900 rounded-3xl p-12 text-center relative overflow-hidden shadow-[0_0_40px_rgba(138,43,226,0.3)]">
-            <div class="absolute top-0 right-0 w-64 h-64 bg-secondary blur-[100px] opacity-20 rounded-full"></div>
-            <div class="relative z-10">
-                <h2 class="font-display text-4xl md:text-5xl font-bold mb-4">Ready to Grow Your Business?</h2>
-                <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">Let Eightronix Media help you build a powerful online presence.</p>
-                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-                    <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-dark font-bold text-lg hover:scale-105 transition-transform">
-                        Start Your Project
-                    </a>
-                    <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-full border border-white text-white font-bold text-lg hover:bg-white/10 transition-colors">
-                        Contact Us
-                    </a>
-                </div>
-            </div>
+        <div class="service-card">
+            <h3>SEO</h3>
+            <p>Improve your website ranking on Google.</p>
         </div>
-    </section>
 
-    <section id="contact" class="py-24 px-6 relative border-t border-white/5 bg-dark reveal">
-        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
-            
-            <div>
-                <h2 class="font-display text-4xl font-bold mb-6">Get In Touch</h2>
-                <p class="text-gray-400 mb-8 text-lg">Have a project in mind or want to learn more about how we can scale your brand? Drop us a message.</p>
-                
-               <div class="flex gap-4 mb-8">
+        <div class="service-card">
+            <h3>Content Creation</h3>
+            <p>Create engaging content for your brand.</p>
+        </div>
 
-<a href="https://www.instagram.com/eightronixmedia.18" target="_blank" class="w-12 h-12 rounded-full glass-card flex items-center justify-center text-xl hover:text-secondary hover:-translate-y-1 transition-all">
-<i class="fa-brands fa-instagram"></i>
-</a>
+        <div class="service-card">
+            <h3>Brand Identity</h3>
+            <p>Build a unique and professional brand.</p>
+        </div>
 
-<a href="https://www.facebook.com/profile.php?id=61588085462597" target="_blank" class="w-12 h-12 rounded-full glass-card flex items-center justify-center text-xl hover:text-secondary hover:-translate-y-1 transition-all">
-<i class="fa-brands fa-facebook-f"></i>
-</a>
+    </div>
 
-<a href="https://wa.me/919274494930" target="_blank" class="w-12 h-12 rounded-full glass-card flex items-center justify-center text-xl hover:text-secondary hover:-translate-y-1 transition-all">
-<i class="fa-brands fa-whatsapp"></i>
-</a>
+</section>
+
+<section class="portfolio" id="portfolio">
+
+    <h2>Our Portfolio</h2>
+
+    <p>Explore Our Creative Work & Projects.</p>
+
+    <div class="portfolio-container">
+
+        <div class="portfolio-card">
+            <h3>Social Media Campaign</h3>
+            <p>Creative Instagram Marketing Campaign.</p>
+        </div>
+
+        <div class="portfolio-card">
+            <h3>Brand Identity Design</h3>
+            <p>Modern Logo and Brand Design.</p>
+        </div>
+
+        <div class="portfolio-card">
+            <h3>Website Development</h3>
+            <p>Professional Business Website Design.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Let's Work Together</h2>
+
+    <p>Have a project in mind? Let's grow your business together.</p>
+
+    <div class="contact-box">
+
+        
+<h3>Connect With Eightronix Media</h3>
+
+<p>Let's Connect & Grow Together!</p>
+
+<div class="social-buttons">
+
+    <a href="https://wa.me/919274494930"
+       target="_blank"
+       class="whatsapp-btn">
+       WhatsApp Us
+    </a>
+
+    <a href="https://www.instagram.com/eightronixmedia/"
+       target="_blank"
+       class="instagram-btn">
+       Follow Instagram
+    </a>
 
 </div>
-            </div>
 
-            <div class="glass-card p-8 rounded-2xl">
-                <form class="space-y-4">
-                    <div>
-                        <label class="block text-sm text-gray-400 mb-2">Name</label>
-                        <input type="text" class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary/50" placeholder="Your name">
-                    </div>
-                    <div>
-                        <label class="block text-sm text-gray-400 mb-2">Email</label>
-                        <input type="email" class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary/50" placeholder="your@email.com">
-                    </div>
-                    <div>
-                        <label class="block text-sm text-gray-400 mb-2">Phone</label>
-                        <input type="tel" class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary/50" placeholder="+91 XXXXX XXXXX">
-                    </div>
-                    <div>
-                        <label class="block text-sm text-gray-400 mb-2">Message</label>
-                        <textarea rows="4" class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary/50" placeholder="Your message..."></textarea>
-                    </div>
-                    <button type="button" class="w-full py-4 rounded-lg bg-secondary text-dark font-bold text-lg hover:bg-white hover:shadow-[0_0_15px_rgba(0,255,255,0.4)] transition-all mt-4">
-                        Send Message
-                    </button>
-                </form>
-            </div>
 
-        </div>
-    </section>
+</section>
 
-    <footer class="border-t border-white/10 bg-[#070707] py-12 px-6">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-            
-            <div class="text-center md:text-left">
-                <a href="#" class="font-display font-bold text-2xl tracking-tighter">
-                    Eightronix<span class="text-secondary">Media</span> 
-                </a>
-                <p class="text-gray-500 text-sm mt-1">Smart Marketing. Real Growth.</p>
-            </div>
+<footer class="footer">
 
-            <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400 font-medium">
-                <a href="#" class="hover:text-white transition-colors">Home</a>
-                <a href="#about" class="hover:text-white transition-colors">About</a>
-                <a href="#services" class="hover:text-white transition-colors">Services</a>
-                <a href="#portfolio" class="hover:text-white transition-colors">Portfolio</a>
-                <a href="blog.html" class="hover:text-white transition-colors">Blog</a>
-                <a href="#contact" class="hover:text-white transition-colors">Contact</a>
-            </div>
+    <h3>EIGHTRONIX MEDIA</h3>
 
-        </div>
-        
-        <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-white/5 text-center text-gray-600 text-sm">
-            &copy; 2026 Eightronix Media – All Rights Reserved.
-        </div>
-    </footer>
-            
-    
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <p>We Build Brands That Grow Online.</p>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Contact</a>
+    </div>
 
-<script>
-gsap.registerPlugin(ScrollTrigger);
+    <p class="copyright">
+        © 2026 Eightronix Media. All Rights Reserved.
+    </p>
 
-gsap.utils.toArray(".reveal").forEach((section) => {
+</footer>
 
-gsap.from(section, {
-opacity: 0,
-y: 80,
-duration: 1,
-scrollTrigger: {
-trigger: section,
-start: "top 80%",
-toggleActions: "play none none none"
-}
 
-});
 
-});
-</script>
- <script>
 
-</script>
-    <script>
-const words=["Revenue.","Growth.","Results."];
-let i=0;
-let j=0;
-let currentWord="";
-let isDeleting=false;
 
-function type(){
 
-currentWord=words[i];
 
-if(isDeleting){
-document.getElementById("typing").textContent=currentWord.substring(0,j-1);
-j--;
-}else{
-document.getElementById("typing").textContent=currentWord.substring(0,j+1);
-j++;
-}
-
-if(!isDeleting && j===currentWord.length){
-isDeleting=true;
-setTimeout(type,1200);
-return;
-}
-
-if(isDeleting && j===0){
-isDeleting=false;
-i++;
-if(i===words.length){i=0;}
-}
-
-setTimeout(type,isDeleting?60:120);
-}
-
-type();
-</script>
 
 </body>
 </html>
